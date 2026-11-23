@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-birthday-chr-00022-261124",
+     "title": "Happy Birthday！白银诺艾尔",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7caff8a12a0e3987f796e9dc7acc64433d6677355093761725e8b7d0b506b0ec/index.html",
+     "banner_asset_id": "img_banner_full_birthday-chr-00022-261124",
+     "start_time": 1795446000000,
+     "start_time_utc": "2026-11-23T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-info-stream-123",
      "title": "holodori官方特别节目确定上线！",
      "type": 4,
