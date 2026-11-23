@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-info-stream-123",
+     "title": "holodori官方特别节目确定上线！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a0b0711de2a88086bfa879695bfba4e9b8c03aebe223c2f0f87580ad67c2f4f4/index.html",
+     "banner_asset_id": "img_banner_full_info-stream-123",
+     "start_time": 1795424400000,
+     "start_time_utc": "2026-11-23T09:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gift-gp_bestgame-261120",
      "title": "我们获得了Google Play Best of 2026 “最佳游戏”奖！",
      "type": 4,
