@@ -41,8 +41,11 @@
 {"id":"la-perm-a03-islandsmall4-title","data":{"id":"la-perm-a03-islandsmall4-title"}}
 {"id":"la-perm-a03-livestage-title","data":{"id":"la-perm-a03-livestage-title","text":"演出"}}
 {"id":"la-perm-a03-resortshop-title","data":{"id":"la-perm-a03-resortshop-title","text":"一条贵宾会所"}}
-{"id":"la-perm-a03-stadium-title","data":{"id":"la-perm-a03-stadium-title","text":"水球大战"}}
+{"id":"la-perm-a03-stadium-title","data":{"id":"la-perm-a03-stadium-title","text":"水花运动场"}}
 {"id":"la-perm-a03-station-title","data":{"id":"la-perm-a03-station-title","text":"Holowork"}}
 {"id":"la-perm-a03-watergun-title","data":{"id":"la-perm-a03-watergun-title","text":"水枪商店"}}
 {"id":"la-target_map-a01-chase","data":{"id":"la-target_map-a01-chase","text":"夜色追逐战"}}
+{"id":"la-target_map-a03-shogi","data":{"id":"la-target_map-a03-shogi","text":"浮排大战"}}
 {"id":"la-target_map-area-a01-29-1-2","data":{"id":"la-target_map-area-a01-29-1-2","text":"夜色追逐战"}}
+{"id":"la-target_map-area-a01-30-1-2","data":{"id":"la-target_map-area-a01-30-1-2","text":"挑战演出"}}
+{"id":"la-target_map-area-a03-20-1-2","data":{"id":"la-target_map-area-a03-20-1-2","text":"浮排大战"}}

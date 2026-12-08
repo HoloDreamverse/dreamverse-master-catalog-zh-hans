@@ -5,6 +5,7 @@
 {"id":"la-achievement_grp-hidden-mission","data":{"id":"la-achievement_grp-hidden-mission","text":"-"}}
 {"id":"la-achievement_grp-item","data":{"id":"la-achievement_grp-item","text":"道具"}}
 {"id":"la-achievement_grp-live_clear","data":{"id":"la-achievement_grp-live_clear","text":"演出"}}
+{"id":"la-achievement_grp-live_tower","data":{"id":"la-achievement_grp-live_tower","text":"挑战演出"}}
 {"id":"la-achievement_grp-login","data":{"id":"la-achievement_grp-login","text":"登录"}}
 {"id":"la-achievement_grp-lost_item","data":{"id":"la-achievement_grp-lost_item","text":"隐秘宝藏"}}
 {"id":"la-achievement_grp-memory","data":{"id":"la-achievement_grp-memory","text":"回忆卡"}}
@@ -13,6 +14,7 @@
 {"id":"la-achievement_grp-minigame_cooking","data":{"id":"la-achievement_grp-minigame_cooking","text":"拼配厨房"}}
 {"id":"la-achievement_grp-minigame_holocard","data":{"id":"la-achievement_grp-minigame_holocard","text":"扑克屋！"}}
 {"id":"la-achievement_grp-minigame_rope","data":{"id":"la-achievement_grp-minigame_rope","text":"跳跳大绳"}}
+{"id":"la-achievement_grp-minigame_shogi","data":{"id":"la-achievement_grp-minigame_shogi","text":"浮排大战"}}
 {"id":"la-achievement_grp-minigame_splashball","data":{"id":"la-achievement_grp-minigame_splashball","text":"水球大战"}}
 {"id":"la-achievement_grp-music","data":{"id":"la-achievement_grp-music","text":"乐曲"}}
 {"id":"la-achievement_grp-photograph","data":{"id":"la-achievement_grp-photograph","text":"拍摄"}}

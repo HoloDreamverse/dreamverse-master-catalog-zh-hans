@@ -62,7 +62,7 @@
 {"id":"la-help_category-faq-questions-3-title","data":{"id":"la-help_category-faq-questions-3-title","text":"我没拿到登录奖励。"}}
 {"id":"la-help_category-faq-questions-4-text","data":{"id":"la-help_category-faq-questions-4-text","text":"持有上限是999999999。\n超过上限的部分会送至礼物箱。"}}
 {"id":"la-help_category-faq-questions-4-title","data":{"id":"la-help_category-faq-questions-4-title","text":"代币和道具有持有上限吗？"}}
-{"id":"la-help_category-faq-questions-5-text","data":{"id":"la-help_category-faq-questions-5-text","text":"礼物领取记录最多可以显示100条。\n超过100条的部分，会按时间先后删除。"}}
+{"id":"la-help_category-faq-questions-5-text","data":{"id":"la-help_category-faq-questions-5-text","text":"礼物领取记录最多可以显示500条。\n超过500条的部分，会按时间先后删除。"}}
 {"id":"la-help_category-faq-questions-5-title","data":{"id":"la-help_category-faq-questions-5-title","text":"我看不到礼物领取记录了。"}}
 {"id":"la-help_category-faq-questions-6-text","data":{"id":"la-help_category-faq-questions-6-text","text":"部分礼物设有领取期限。\n各类礼物的具体领取期限，请在礼物箱查看。\n礼物一旦过期就会消失，请及时领取。"}}
 {"id":"la-help_category-faq-questions-6-title","data":{"id":"la-help_category-faq-questions-6-title","text":"我还没领礼物，礼物就不见了。"}}
@@ -158,6 +158,8 @@
 {"id":"la-help_category-help-game-7-title","data":{"id":"la-help_category-help-game-7-title","text":"关于夜色追逐战"}}
 {"id":"la-help_category-help-game-8-text","data":{"id":"la-help_category-help-game-8-text","text":"水球大战是分成3队，每队3人，操控汽艇将球顶入敌方球门的水上迷你游戏。\n任意队伍的分数达标或归零，或时间用尽时，比赛结束。\n奖励会根据队伍名次、个人成绩进行发放。\n水球大战仅支持“多人游戏”，支持最多9人同时游玩。\n\n可以点选水球大战首页的［？］查看详细玩法。"}}
 {"id":"la-help_category-help-game-8-title","data":{"id":"la-help_category-help-game-8-title","text":"关于水球大战"}}
+{"id":"la-help_category-help-game-9-text","data":{"id":"la-help_category-help-game-9-text","text":"浮排大战是需要操作不同职能的holo成员，设法让对手的领队落水的迷你游戏。\n想要获胜，可以使对手的领队落水，或者让我方的领队冲锋陷阵。\n\n奖励会根据对局胜负进行发放。\n游戏模式分为“单人模式”“多人模式”2种。\n“多人模式”中，最多支持2名玩家游玩。\n\n详情可点击浮排大战首页的［？］查看具体玩法。\n\n▼监修\n“浮排大战”的游戏规则基于“动物将棋”。\n“动物将棋”游戏设计者，兼本游戏监修：北尾まどか"}}
+{"id":"la-help_category-help-game-9-title","data":{"id":"la-help_category-help-game-9-title","text":"关于浮排大战"}}
 {"id":"la-help_category-help-item-1-text","data":{"id":"la-help_category-help-item-1-text","text":"在“持有物品”中，可以查看当前持有的各种道具数量、用途及获得方式。\n如果是限时道具，则会一并显示该道具的有效期。\n注意：超过有效期限的限时道具会消失。"}}
 {"id":"la-help_category-help-item-1-title","data":{"id":"la-help_category-help-item-1-title","text":"关于持有物品"}}
 {"id":"la-help_category-help-item-2-text","data":{"id":"la-help_category-help-item-2-text","text":"“自选盒”是一个礼物盒子，可以自主选择1个喜欢的道具。\n在“持有物品”中点选自选盒，即可选择道具。"}}
@@ -206,7 +208,7 @@
 {"id":"la-help_category-help-profile-1-title","data":{"id":"la-help_category-help-profile-1-title","text":"关于个人资料"}}
 {"id":"la-help_category-help-profile-2-text","data":{"id":"la-help_category-help-profile-2-text","text":"“定制个人资料卡”会显示在你的个人资料和排行榜，进行多人游戏时也会展示。\n可以用喜欢的成员、回忆卡作为基底，自由配置称号、贴图等组件。\n每人最多可以保存20张定制个人资料卡（包括默认卡片）。"}}
 {"id":"la-help_category-help-profile-2-title","data":{"id":"la-help_category-help-profile-2-title","text":"关于定制个人资料卡"}}
-{"id":"la-help_category-help-profile-3-text","data":{"id":"la-help_category-help-profile-3-text","text":"在个人资料中，可以选择是否公开基本信息、holo成员、演出和游戏的详情。\n可以在各项信息的下方选择公开或不公开。"}}
+{"id":"la-help_category-help-profile-3-text","data":{"id":"la-help_category-help-profile-3-text","text":"个人资料中的基本信息、holo成员、演出和游戏的详情可切换“公开”“不公开”“仅对好友公开”。\n\n可以在个人资料的下方调整该设置。"}}
 {"id":"la-help_category-help-profile-3-title","data":{"id":"la-help_category-help-profile-3-title","text":"关于公开设置"}}
 {"id":"la-help_category-help-profile-4-text","data":{"id":"la-help_category-help-profile-4-text","text":"个人资料里提供了5个栏位，用于设置称号。\n称号有着不同的尺寸，不同尺寸占用的栏位也不同。\n\n▼各尺寸占用的栏位\n・小尺寸：占用1栏\n・中尺寸：占用2栏\n・大尺寸：占用3栏"}}
 {"id":"la-help_category-help-profile-4-title","data":{"id":"la-help_category-help-profile-4-title","text":"关于称号"}}
@@ -232,6 +234,8 @@
 {"id":"la-help_category-help-rhythm-11-title","data":{"id":"la-help_category-help-rhythm-11-title","text":"关于多人演出"}}
 {"id":"la-help_category-help-rhythm-12-text","data":{"id":"la-help_category-help-rhythm-12-text","text":"在自动演出模式中，可以消耗自动票券，自动完成演出。\n演出开始前，在编辑小队界面开启“AUTO”，即可使用自动票券。\n\n自动演出中只会出现专用的“AUTO”判定，连击不会有得分加成。\n另外，结算界面也不会显示判定等数据。\n\n※部分成就无法在自动演出中解锁。"}}
 {"id":"la-help_category-help-rhythm-12-title","data":{"id":"la-help_category-help-rhythm-12-title","text":"关于自动演出"}}
+{"id":"la-help_category-help-rhythm-13-text","data":{"id":"la-help_category-help-rhythm-13-text","text":"在挑战演出中，可以挑战各个关卡的课题曲，努力达到目标分值。\n达成目标分值后即视为通关，可以领取奖励并进入下一个关卡。\n※已通关的关卡无法再次挑战。\n\n将各个关卡的加成成员编入队伍，就能获得加成效果，提升小队总分。\n应用加成效果时，小队总分下方会显示“＋加成效果值”。\n※加成效果值不会计入小队总分的合计数值。\n※判断是否达成成就时，不会采用小队总分加上加成效果值后的数值。\n※不含加成成员效果的得分，将计入各个乐曲的高分纪录。\n\n详情请选择挑战演出首页的［？］查看详细玩法。"}}
+{"id":"la-help_category-help-rhythm-13-title","data":{"id":"la-help_category-help-rhythm-13-title","text":"关于挑战演出"}}
 {"id":"la-help_category-help-rhythm-2-text","data":{"id":"la-help_category-help-rhythm-2-text","text":"小队包含1名领队和5名队员。\n每个holo成员最多可以加入10个小队。\n\n小队总分是在演出中得分的参考指标。\n小队总分越高，在演出中能获得的分数就越多。\n小队总分的数值由领队的服装技能、成员的参数和技能来决定。\n\n※由于计算“小队总分”时会考虑主动技能是否平等发动，因此在部分阵容中，若解锁Holo成员面板上的“技能发动频率UP”模块，可能反而会导致数值降低。"}}
 {"id":"la-help_category-help-rhythm-2-title","data":{"id":"la-help_category-help-rhythm-2-title","text":"关于小队"}}
 {"id":"la-help_category-help-rhythm-3-text","data":{"id":"la-help_category-help-rhythm-3-text","text":"“音符”指的是在演出时沿着轨道出现的图标。\n当音符流过轨道，与判定线恰好重叠时，根据音符的种类执行对应操作，就会产生判定。\n\n判定的种类分为PERFECT、GREAT、GOOD、BAD、MISS，会影响乐曲的得分和连击。\nGREAT以上的点击判定不会导致断连，但GOOD、BAD、MISS会中止连击统计。\n如果得到BAD或MISS判定，还会扣除生命值。\n\n另外，音符主要分为以下种类：\n\n▼蓝色普通音符\n与判定线重合的瞬间点击\n\n▼粉色滑轨音符\n音符落下时滑动\n请注意：连续出现滑轨音符时，可以将手指放在屏幕上持续滑动。\n\n▼绿色长音符\n沿音符轨迹长按滑动\n请注意：长音符到达终点时，即使没有及时放开手指也不影响判定。\n请注意：即便中途短暂放开手指，长音符仍可继续，因此在需要滑动的谱面中，可以中途切换手指。\n\n▼黄色重音音符\n容易出现PERFECT判定，点击时会发出特殊的声音\n\n▼灰色音符\n如果在演出选项中开启“节奏辅助”功能，当进行到反拍等段落时，普通音符会变为灰色，更容易看出节奏偏移。"}}
@@ -250,7 +254,7 @@
 {"id":"la-help_category-help-rhythm-9-title","data":{"id":"la-help_category-help-rhythm-9-title","text":"关于乐曲商店"}}
 {"id":"la-help_category-help-shop-1-text","data":{"id":"la-help_category-help-shop-1-text","text":"在商店里可以购买蓝色钻石和礼包，还可以订阅Holo通行证、会员资格及高级任务通行证。\n\n此外，还有可以兑换道具的“Holo贴纸兑换”和“特殊Holo贴纸兑换”。"}}
 {"id":"la-help_category-help-shop-1-title","data":{"id":"la-help_category-help-shop-1-title","text":"关于商店"}}
-{"id":"la-help_category-help-shop-2-text","data":{"id":"la-help_category-help-shop-2-text","text":"“Holo通行证”是支付月费换取各种特典的订阅服务。\n\n▼有效期内的特典\n・奖励加成：演出及迷你游戏的通关奖励翻倍。\n・提升能量上限：演出及迷你游戏能量上限翻倍。\n\n※活动Pt、活动徽章也适用奖励加成。\n\n▼加入/续订特典\n・购买时、续订时都会获得360颗蓝色钻石。\n\n▼注意事项\n・Holo通行证的有效期为自加入日/续订日起1个月。\n・正在订阅的Holo通行证有效期满后，会自动进行续订。\n・Steam版无法进行加入操作，但在iOS・Android版中获取的Holo通行证会在Steam版中生效。\n・关于解除Holo通行证订阅的方法，请进入［梦幻乐园］→［菜单］→［商店］→［Holo通行证］页面，选择“＋”来查看［详情］。"}}
+{"id":"la-help_category-help-shop-2-text","data":{"id":"la-help_category-help-shop-2-text","text":"“Holo通行证”是支付月费换取各种特典的订阅服务。\n\n▼有效期内的特典\n・奖励加成：演出及迷你游戏的奖励翻倍。\n・提升能量上限：演出及迷你游戏能量上限翻倍。\n\n※活动Pt、活动徽章也适用奖励加成。\n※各乐曲的达成奖励不适用奖励加成。\n※任务、多人游戏的私人房间、以及浮排大战的NORMAL模式同样不适用奖励加成。\n\n▼加入/续订特典\n・购买时、续订时都会获得360颗蓝色钻石。\n\n▼注意事项\n・Holo通行证的有效期为自加入日/续订日起1个月。\n・正在订阅的Holo通行证有效期满后，会自动进行续订。\n・Steam版无法进行加入操作，但在iOS・Android版中获取的Holo通行证会在Steam版中生效。\n・关于解除Holo通行证订阅的方法，请进入［梦幻乐园］→［菜单］→［商店］→［Holo通行证］页面，选择“＋”来查看［详情］。"}}
 {"id":"la-help_category-help-shop-2-title","data":{"id":"la-help_category-help-shop-2-title","text":"关于Holo通行证"}}
 {"id":"la-help_category-help-shop-3-text","data":{"id":"la-help_category-help-shop-3-text","text":"“会员资格”是支付月费换取各种特典的订阅服务。\n每位holo成员都有独立的会员社群，提供的特典内容也各不相同。\n\n▼有效期内的特典\n・加入特典贴图\n・加入特典称号\n・官方粉丝徽记\n※以上内容每位holo成员各不相同。\n※在超出会员有效期后就无法使用。\n\n▼加入/续订特典\n▽首次加入\n・该成员的会员奖章×6（其中3枚为首次加入特典）\n\n▽第2次及往后加入\n・该成员的会员奖章×3\n\n▽续订时\n・该成员的会员奖章×3\n\n※将于加入时、续订后登录游戏时发放到账户中。\n※会员奖章可以兑换会员内部道具。\n※通过该途径获得的道具，在解除会员订阅后也能继续使用。\n※在解锁对应的holo成员后，即可使用其会员特典表情及乐园服装。\n\n▼注意事项\n・会员资格的有效期为自加入日/续订日起1个月。\n・正在订阅的会员有效期满后，会自动进行续订。\n・Steam版无法进行加入操作，但在iOS・Android版中获取的会员特典会在Steam版中生效。\n・关于解除会员订阅的方法，请进入［梦幻乐园］→［菜单］→［商店］→［会员］页面，选择“＋”来查看［详情］。"}}
 {"id":"la-help_category-help-shop-3-title","data":{"id":"la-help_category-help-shop-3-title","text":"关于会员"}}
