@@ -143,17 +143,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-info-maintenance-261124",
-     "title": "维护公告",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5751d67250251c108266a98831d7431f67d9f59731783fd66a7de32fcb8d1b11/index.html",
-     "banner_asset_id": "img_banner_full_maintenance-info",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-mv-release",
      "title": "关于新增部分乐曲MV的公告",
      "type": 4,
@@ -338,6 +327,17 @@
      "banner_asset_id": "img_banner_full_hololive-pass-release",
      "start_time": 1784772000000,
      "start_time_utc": "2026-07-23T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-common-001",
+     "title": "holodori扭蛋开放",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/49f64d19595a83d6bc892295af187f51e3dcbd185ccdd82f7dc257f70f6b51ca/index.html",
+     "banner_asset_id": "img_banner_full_gacha-common-001",
+     "start_time": 1784685600000,
+     "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": ""
     }
    ]
