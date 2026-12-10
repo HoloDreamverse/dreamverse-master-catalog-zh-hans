@@ -508,11 +508,11 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "chs",
-  "masterVersion": "92db6503322b911e6941052ec66d4a10bcc753f3cdb11889c7c7efc90989c78c",
+  "masterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
   "notices": {
     "notices/notices_chs.json": {
       "bytes": 19049,
-      "sha256": "5fcbbb1bf2a39f8d6a18a11bf6d33e3e7c6ca496bfb1511f8523e1ac60cd1fc4"
+      "sha256": "e57e631a2cb03e748eeafab17e9db7554c7b6d211e9185678f70d59d839a34de"
     }
   },
   "region": "jp",
