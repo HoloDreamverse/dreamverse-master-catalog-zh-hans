@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-birthday-chr-03009-261212",
+     "title": "Happy Birthday！Kobo Kanaeru",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1ec2061eb8391d7ef28b058240a7dd379eac568e13c559fcf4325ddc5c54e487/index.html",
+     "banner_asset_id": "img_banner_full_birthday-chr-03009-261212",
+     "start_time": 1797001200000,
+     "start_time_utc": "2026-12-11T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Your Present, Me♡扭蛋上线！",
      "type": 1,
