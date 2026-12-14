@@ -44,17 +44,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-music-release-261201",
-     "title": "添加乐曲《HEADSHOT》！",
-     "type": 5,
-     "type_name": "music_update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ed82cd3eec95b3a20e8994c1d3d07b979f980296ba82cdad55a44a3a77708b96/index.html",
-     "banner_asset_id": "img_banner_full_music-release-m0726",
-     "start_time": 1796126400000,
-     "start_time_utc": "2026-12-01T12:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "全新迷你游戏“浮排大战”开幕！",
      "type": 3,
