@@ -11,17 +11,6 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-news-birthday-chr-00010-261213",
-     "title": "Happy Birthday！百鬼绫目",
-     "type": 6,
-     "type_name": "campaign",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e4848390068e41aee69f1e39667954df447b4511a2c9da5c7fcf6f918f40f9c0/index.html",
-     "banner_asset_id": "img_banner_full_birthday-chr-00010-261213",
-     "start_time": 1797087600000,
-     "start_time_utc": "2026-12-12T15:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Your Present, Me♡扭蛋上线！",
      "type": 1,
