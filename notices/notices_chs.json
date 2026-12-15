@@ -11,6 +11,28 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-gacha-pickup-261216-pre",
+     "title": "【预告】闪烁☆Illuminated Holiday扭蛋即将上线！",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0bc586b5557f5ba8e624da3b26188fb01a655e75f0c6f10231d8d89111f58a89/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261216",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-relay-005-pre",
+     "title": "【预告】瞩目焦点活动《白色的气息消逝在冬空中》上线！",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/efa700671249afcc2753b4ef652cd355eff7168d3643a42b561f62b35c09e1dd/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Your Present, Me♡扭蛋上线！",
      "type": 1,
