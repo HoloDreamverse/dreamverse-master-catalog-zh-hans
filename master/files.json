@@ -58,8 +58,8 @@
       "sha256": "fb35a2d19cb199f2e371b4ed504367cc8c221a60a4981b7291ee5bc65601f4b6"
     },
     "master/data/LangCharacterVoice_Chs.jsonl": {
-      "bytes": 4887707,
-      "sha256": "fa5f89db662ebde04048061ce291cf42d7597777a4c34ef7149bc2b06ce7e176"
+      "bytes": 4887700,
+      "sha256": "333ddf7c8d9985ae0f5a876830f9c95bb331ae576a970db76c53744bb63cc519"
     },
     "master/data/LangCharacter_Chs.jsonl": {
       "bytes": 54161,
@@ -334,12 +334,12 @@
       "sha256": "cc842c939d1843373dcf82caf6df738fb9afe5c2cd64ab160ea515a302f9b592"
     },
     "master/data/LangMusicMv_Chs.jsonl": {
-      "bytes": 19453,
-      "sha256": "ff766f55ef033736703368bf554f4bd19d83aa40be315f1c20423594ae97b42f"
+      "bytes": 19550,
+      "sha256": "24657a0fbe1ed50ec8a722ab1f38cca38a0d1b1e68f4f0c07145578b95b4a140"
     },
     "master/data/LangMusic_Chs.jsonl": {
-      "bytes": 258800,
-      "sha256": "75873229abe6c887abd629691ec9b9fbace9b98f633851e48961a9c8f7ae8b25"
+      "bytes": 259737,
+      "sha256": "0241fe08b75a9f2813eb13e4e72b6957de6b5d6a75deb7ecbddc87129a97006e"
     },
     "master/data/LangParkAccessory_Chs.jsonl": {
       "bytes": 22498,
@@ -482,8 +482,8 @@
       "sha256": "a2873ce69a3e44569498519aa744e6ce2251927ca8ae42ba857f36f9d3eb8824"
     },
     "master/data/LangTipsDetail_Chs.jsonl": {
-      "bytes": 112216,
-      "sha256": "432c2491027bf83ce9d88d3dcc0bd8cd45cb987a5fbca78fe2357dde5ba5ca3d"
+      "bytes": 112198,
+      "sha256": "7afc7c648e3fe5cc1fac6c19c522d50b7de03274c8d070683e2f2b3f86065266"
     },
     "master/data/LangTips_Chs.jsonl": {
       "bytes": 23989,
@@ -508,11 +508,11 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "chs",
-  "masterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
+  "masterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
   "notices": {
     "notices/notices_chs.json": {
-      "bytes": 17077,
-      "sha256": "8af8c019ebb00a9ea3cfd90fa53804c7e5f4a73801d3a2f227b2d88adcee3353"
+      "bytes": 18052,
+      "sha256": "8540e9e3dcb876061535ae2c997dd1a8154a874908fa3d6f80bd9e7b1c166a7c"
     }
   },
   "region": "jp",

@@ -22,6 +22,17 @@
      "external_url": ""
     },
     {
+     "id": "notice-news-music-release-261216",
+     "title": "添加乐曲《Heart＆Peace》！",
+     "type": 5,
+     "type_name": "music_update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2640cd804e6f7e90fd9bbfc23a331d61b753bef013838bb4e78de5ae929cef39/index.html",
+     "banner_asset_id": "img_banner_full_music-release-m0553",
+     "start_time": 1797422400000,
+     "start_time_utc": "2026-12-16T12:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-marathon_event-relay-005",
      "title": "瞩目焦点活动《白色的气息消逝在冬空中》上线！",
      "type": 2,
@@ -418,6 +429,17 @@
      "start_time": 1784685600000,
      "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": "https://discord.gg/hololive-dreams"
+    },
+    {
+     "id": "notice-pr-area3_goods_sale",
+     "title": "",
+     "type": 0,
+     "type_name": "unknown",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e4f532a3cd3b3d44c4a60b20383b7e9093dae5800624503f451c5f2d26f0b6e2/index.html",
+     "banner_asset_id": "img_banner_full_sub-area3-goods-sale",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": "https://shop.hololivepro.com/en/pages/hololive-dreams-store"
     }
    ]
   }
