@@ -1,6 +1,6 @@
 {
   "region": "jp",
-  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "lang": "chs",
   "langOnly": true,
   "packCount": 126,
@@ -933,11 +933,11 @@
     },
     {
       "type": "LangMusic_Chs",
-      "fileName": "4af43f421a715334566e38f7c57ff1dad5b9f62ffb9f1489b0e86c17e32b43d2",
-      "rawPath": "4af43f421a715334566e38f7c57ff1dad5b9f62ffb9f1489b0e86c17e32b43d2",
-      "fileSize": 307200,
-      "rawSha256": "efa13fd049e6f1dec3f4a0ddb3be6c8faead9b00c13298b9e31b69630f10c5fb",
-      "rowCount": 2617,
+      "fileName": "72ab4dc55d983d750d7e90770dd5f383e30081da2bdbaed41cb32ca98df5a665",
+      "rawPath": "72ab4dc55d983d750d7e90770dd5f383e30081da2bdbaed41cb32ca98df5a665",
+      "fileSize": 311296,
+      "rawSha256": "7a4e7832ff9b7c3142726fb9ee4b2c1690c45b54b6aef98550f397ea5845e173",
+      "rowCount": 2627,
       "schemaFound": true,
       "output": "data/LangMusic_Chs.jsonl",
       "status": "ok"
