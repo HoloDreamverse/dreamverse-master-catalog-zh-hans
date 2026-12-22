@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-info-stream-152",
+     "title": "holodori官方特别节目确定上线！",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/408e89f042edd20d442ae66113535ebdd39d8746854a66ca56ee80efb75155d8/index.html",
+     "banner_asset_id": "img_banner_full_info-stream-152",
+     "start_time": 1797937200000,
+     "start_time_utc": "2026-12-22T11:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-shop-membership-261222-pre",
      "title": "【预告】会员新增“表情”！",
      "type": 4,
